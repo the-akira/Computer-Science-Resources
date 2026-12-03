@@ -52,6 +52,7 @@
 - [Robotics by Prof. Pratihar](https://www.youtube.com/watch?v=rYWJdZ5qg6M&amp;list=PLbRMhDVUMngcdUbBySzyzcPiFTYWr4rV_)
 - [Lecture Collection, Introduction to Robotics](https://www.youtube.com/watch?v=0yD3uBshJB0&amp;list=PL65CC0384A1798ADF)
 - [AI for Robotics](https://www.youtube.com/watch?v=Uqt_pRbR8rI&amp;list=PLAwxTw4SYaPkCSYXw6-a_aAoXVKLDwnHK)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Robot, Isaac Asimov Audiobook](https://www.youtube.com/watch?v=3MKehEokycA)
 - [What is Cybernetics](https://www.youtube.com/watch?v=JJ6orMfmorg)
 - [Robot Dynamics and Control](https://home.deib.polimi.it/gini/robot/docs/spong.pdf)
